@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>San Valentin Carta 1v</title>
+</head>
+<body>
+    <h1>¡Para mi dálmata hermosaa! ❤️</h1>
+    <div class="contenedor">
+        <div class="envoltura-sobre">
+            <div class="sobre">
+                <div class="carta">
+                    <div class="contenido">
+    <p>
+        Hola amor, hoy es <strong>17 de octubre</strong> un día tan anhelado por mi en todos los años que transcurren junto a ti❤️‍🩹.<br>
+        Agradezco siempre al destino el hecho de poder reconciliarnos después de tanto lio en el pasado, lio que en la actualidad que <strong>ya no vale la pena recordar</strong>(fuerarecuerdosdemierda); simplemente estoy tan feliz de ser el único foco de atención de una chica tan <strong>bella y perfecta</strong> como tú, aprecio mucho todo el tiempo que me has llevado aguantado.🥺❤️<br>
+        Realmente quisiera seguir estando contigo, de aquí hasta muuuuuuuuyyy lejos, que realmente cueste muuuucho nuestra separación.⭐<br>
+        No pienso en buscar a NADIE MAS, <strong>siempre te elegiría a ti mil veces..✨</strong><br>
+        Además.. creo que ya es hora.. me siento lista y super enamorada para el paso que hemos estado esperando..<br>
+        Mi niña hermosa, no quiero hacerte esperar más, no quiero que alguna obra del destino nos separe nuevamente, <strong>no quiero que seas de nadie más.</strong><br>
+        <strong>Quiero pedirte aquí y ahora el que seamos nuevamente pareja, novias🌟🌟</strong><br>
+        Realmente quiero estar por mucho tiempo más a tu lado, apoyándote y motivándote a seguir adelante.. juntas..❤️‍🩹❤️‍🩹<br>
+        29/10/25<br>
+        Leí nuevamente esta carta y.. me salieron lágrimas asjhdfajfa, realmente siempre querré tenerte conmigo, eres lo que siempre necesito y necesitaré como compañía y pareja.<br>
+        Quisiera recalcar algo que vine diciendo desde que se conoció la idea de juntarnos nuevamente.. <em>"Muy difícilmente, casi imposible, me fijaría en otra persona que no seas TÚ.🫦"</em><br>
+        <strong>Je t'aime infiniment.. sé mi razón para seguir existiendo🩷🩷</strong>
+    </p>
+</div>
+<div class="music-container">
+    <button class="heart-btn" id="playButton">
+        <span>❤️ Toca para reproducir la canción</span>
+    </button>
+    <audio id="song" src="Nuestra canción.mp3"></audio>
+</div>
+                </div>
+            </div>
+            <div class="corazon"></div>
+            <div class="solapa-derecha"></div>
+            <div class="solapa-izquierda"></div>
+        </div>
+    </div>
+    <!-- <script src="script_v2.js"></script> -->
+     <script src="script_v2.js"></script>
+     <script>
+    const playButton = document.getElementById('playButton');
+    const audio = document.getElementById('song');
+    let isPlaying = false;
+
+    playButton.addEventListener('click', function() {
+        if (isPlaying) {
+            audio.pause();
+            playButton.innerHTML = '<span>❤️ Toca para reproducir la canción</span>';
+            playButton.classList.remove('playing');
+            isPlaying = false;
+        } else {
+            audio.play();
+            playButton.innerHTML = '<span>🔊 Nuestra canción...</span>';
+            playButton.classList.add('playing');
+            isPlaying = true;
+        }
+
+        // Cuando termine la canción
+        audio.onended = function() {
+            playButton.innerHTML = '<span>❤️ Toca para reproducir la canción</span>';
+            playButton.classList.remove('playing');
+            isPlaying = false;
+        };
+    });
+</script>
+</body>
+</html>
